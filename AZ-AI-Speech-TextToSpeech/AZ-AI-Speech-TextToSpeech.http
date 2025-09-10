@@ -1,0 +1,6 @@
+@AZ_AI_Speech_TextToSpeech_HostAddress = http://localhost:5271
+
+GET {{AZ_AI_Speech_TextToSpeech_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
